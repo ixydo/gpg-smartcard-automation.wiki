@@ -21,7 +21,7 @@ Once you have a stock OS installed on an SD card for the device you'll need to a
 ```
 apt update
 apt dist-upgrade
-apt install gnupg2 scdaemon paperkey cryptsetup
+apt install gnupg2 scdaemon paperkey cryptsetup python3-pip
 pip3 install yubikey-manager
 ```
 
