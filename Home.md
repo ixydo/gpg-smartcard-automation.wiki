@@ -29,4 +29,6 @@ pip3 install yubikey-manager
 
 You may want to store your GPG key material on an encrypted USB stick.  This isn't essential if you're only storing your GPG keys on the device in an encrypted format.  The main README.md contains instructions for using ZFS with eCryptFS, however ZFS won't work on a 32bit Rasbian.  On Raspbian/Debian if you want encryption you can use LUKS, and choose a filesystem of your preference.
 
-# Once you have the foundations set up the remaining steps are the same as before.  Refer to the details in the main README.md
+# Next steps
+
+Once you have the foundations set up the remaining steps are the same as before.  Refer to the details in the main README.md
